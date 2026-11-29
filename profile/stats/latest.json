@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 06:19 CST",
+  "generatedAt": "2026-11-30 06:24 CST",
   "org": "ternsms",
   "repos": [
     "ternsms/baoliao-orcabot",
@@ -11,11 +11,11 @@
     "ternsms/webclone",
     "ternsms/legacy-smpp-proxy"
   ],
-  "totalCommits": 3959,
+  "totalCommits": 3973,
   "contributors": [
     {
       "login": "backspace135",
-      "commits": 1343,
+      "commits": 1348,
       "repos": [
         ".github",
         "baoliao-orcabot",
@@ -28,14 +28,14 @@
     },
     {
       "login": "Night-stars-1",
-      "commits": 949,
+      "commits": 951,
       "repos": [
         "baoliao",
         "legacy-smpp-proxy",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-11-28"
+      "lastDate": "2026-11-29"
     },
     {
       "login": "xiaoxiongxiong",
@@ -57,23 +57,23 @@
     },
     {
       "login": "yuda-bai",
-      "commits": 148,
+      "commits": 150,
       "repos": [
         "baoliao",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-11-28"
+      "lastDate": "2026-11-29"
     },
     {
       "login": "fobole-openthedoor",
-      "commits": 97,
+      "commits": 102,
       "repos": [
         "dlr_app",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-11-29"
+      "lastDate": "2026-11-30"
     },
     {
       "login": "ganxieyou",
@@ -113,14 +113,14 @@
   ],
   "languages": {
     "Python": 998607,
-    "Go": 44639452,
-    "TypeScript": 18265111,
+    "Go": 44888090,
+    "TypeScript": 18377363,
     "CSS": 343606,
     "Dockerfile": 17343,
     "HTML": 114671,
     "Makefile": 40113,
-    "JavaScript": 1390764,
-    "Vue": 10788168,
+    "JavaScript": 1393012,
+    "Vue": 10825408,
     "Shell": 470533,
     "Solidity": 13685,
     "HCL": 2417,
