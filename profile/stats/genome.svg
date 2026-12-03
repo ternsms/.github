@@ -31,23 +31,23 @@
   </defs>
   <rect class="bg border" x="0.5" y="0.5" width="899" height="621" rx="6" fill="none"/>
 <text class="title" x="28" y="36">Code composition</text>
-  <text class="muted" x="872" y="29" text-anchor="end">75.08 MB · 17126 files</text>
-  <text class="tiny" x="872" y="46" text-anchor="end">2026-12-02 21:25 CST</text>
+  <text class="muted" x="872" y="29" text-anchor="end">75.72 MB · 17231 files</text>
+  <text class="tiny" x="872" y="46" text-anchor="end">2026-12-04 01:42 CST</text>
     <line class="rule" x1="28" y1="58" x2="872" y2="58"/>
     <defs><clipPath id="language-bar"><rect x="28" y="76" width="844" height="12" rx="6"/></clipPath></defs>
-    <g clip-path="url(#language-bar)"><rect x="28" y="76" width="490.59" height="12" fill="#00ADD8"/><rect x="518.5899999999999" y="76" width="198.88" height="12" fill="#3178C6"/><rect x="717.47" y="76" width="117.17" height="12" fill="#64748B"/><rect x="834.64" y="76" width="15.03" height="12" fill="#F1E05A"/><rect x="849.67" y="76" width="10.71" height="12" fill="#3572A5"/><rect x="860.38" y="76" width="5.05" height="12" fill="#89E051"/><rect x="865.43" y="76" width="3.68" height="12" fill="#563D7C"/><rect x="869.11" y="76" width="1.23" height="12" fill="#E34C26"/><rect x="870.34" y="76" width="0.8" height="12" fill="#64748B"/><rect x="871.14" y="76" width="0.44" height="12" fill="#427819"/><rect x="871.58" y="76" width="0.18" height="12" fill="#384D54"/><rect x="871.76" y="76" width="0.15" height="12" fill="#64748B"/><rect x="871.91" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.94" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.97" y="76" width="0.03" height="12" fill="#64748B"/></g>
+    <g clip-path="url(#language-bar)"><rect x="28" y="76" width="491.78" height="12" fill="#00ADD8"/><rect x="519.78" y="76" width="197.74" height="12" fill="#3178C6"/><rect x="717.52" y="76" width="117.43" height="12" fill="#64748B"/><rect x="834.95" y="76" width="14.92" height="12" fill="#F1E05A"/><rect x="849.87" y="76" width="10.61" height="12" fill="#3572A5"/><rect x="860.48" y="76" width="5" height="12" fill="#89E051"/><rect x="865.48" y="76" width="3.66" height="12" fill="#563D7C"/><rect x="869.14" y="76" width="1.21" height="12" fill="#E34C26"/><rect x="870.35" y="76" width="0.8" height="12" fill="#64748B"/><rect x="871.15" y="76" width="0.43" height="12" fill="#427819"/><rect x="871.58" y="76" width="0.19" height="12" fill="#384D54"/><rect x="871.77" y="76" width="0.14" height="12" fill="#64748B"/><rect x="871.91" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.94" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.97" y="76" width="0.03" height="12" fill="#64748B"/></g>
 
     <circle cx="34" cy="124" r="4" fill="#00ADD8"/>
     <text class="ink" x="48" y="128">Go</text>
-    <text class="muted" x="872" y="128" text-anchor="end">58.1% · 43.64 MB</text>
+    <text class="muted" x="872" y="128" text-anchor="end">58.3% · 44.12 MB</text>
     <line class="rule" x1="28" y1="145" x2="872" y2="145"/>
     <circle cx="34" cy="158" r="4" fill="#3178C6"/>
     <text class="ink" x="48" y="162">TypeScript</text>
-    <text class="muted" x="872" y="162" text-anchor="end">23.6% · 17.69 MB</text>
+    <text class="muted" x="872" y="162" text-anchor="end">23.4% · 17.74 MB</text>
     <line class="rule" x1="28" y1="179" x2="872" y2="179"/>
     <circle cx="34" cy="192" r="4" fill="#64748B"/>
     <text class="ink" x="48" y="196">Vue</text>
-    <text class="muted" x="872" y="196" text-anchor="end">13.9% · 10.42 MB</text>
+    <text class="muted" x="872" y="196" text-anchor="end">13.9% · 10.54 MB</text>
     <line class="rule" x1="28" y1="213" x2="872" y2="213"/>
     <circle cx="34" cy="226" r="4" fill="#F1E05A"/>
     <text class="ink" x="48" y="230">JavaScript</text>
