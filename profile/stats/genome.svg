@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="656" viewBox="0 0 900 656" role="img" aria-label="Code composition">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="894" viewBox="0 0 900 894" role="img" aria-label="Code composition">
   <defs>
     <style>
       .bg { fill: #ffffff; }
@@ -29,75 +29,103 @@
       }
     </style>
   </defs>
-  <rect class="bg border" x="0.5" y="0.5" width="899" height="655" rx="6" fill="none"/>
+  <rect class="bg border" x="0.5" y="0.5" width="899" height="893" rx="6" fill="none"/>
 <text class="title" x="28" y="36">Code composition</text>
-  <text class="muted" x="872" y="29" text-anchor="end">75.27 MB · 17211 files</text>
-  <text class="tiny" x="872" y="46" text-anchor="end">2026-12-13 14:10 CST</text>
+  <text class="muted" x="872" y="29" text-anchor="end">141.61 MB · 26941 files</text>
+  <text class="tiny" x="872" y="46" text-anchor="end">2026-12-14 13:59 CST</text>
     <line class="rule" x1="28" y1="58" x2="872" y2="58"/>
     <defs><clipPath id="language-bar"><rect x="28" y="76" width="844" height="12" rx="6"/></clipPath></defs>
-    <g clip-path="url(#language-bar)"><rect x="28" y="76" width="496.47" height="12" fill="#00ADD8"/><rect x="524.47" y="76" width="186.29" height="12" fill="#3178C6"/><rect x="710.76" y="76" width="120.01" height="12" fill="#64748B"/><rect x="830.77" y="76" width="15.26" height="12" fill="#3572A5"/><rect x="846.03" y="76" width="15.12" height="12" fill="#F1E05A"/><rect x="861.15" y="76" width="5.03" height="12" fill="#89E051"/><rect x="866.18" y="76" width="2.9" height="12" fill="#563D7C"/><rect x="869.08" y="76" width="1.22" height="12" fill="#E34C26"/><rect x="870.3" y="76" width="0.8" height="12" fill="#64748B"/><rect x="871.1" y="76" width="0.45" height="12" fill="#427819"/><rect x="871.55" y="76" width="0.19" height="12" fill="#384D54"/><rect x="871.74" y="76" width="0.15" height="12" fill="#64748B"/><rect x="871.89" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.92" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.95" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.98" y="76" width="0.02" height="12" fill="#64748B"/></g>
+    <g clip-path="url(#language-bar)"><rect x="28" y="76" width="444.44" height="12" fill="#3178C6"/><rect x="472.44" y="76" width="288.04" height="12" fill="#00ADD8"/><rect x="760.48" y="76" width="71.5" height="12" fill="#64748B"/><rect x="831.98" y="76" width="13.64" height="12" fill="#3572A5"/><rect x="845.62" y="76" width="13.6" height="12" fill="#F1E05A"/><rect x="859.22" y="76" width="4.65" height="12" fill="#89E051"/><rect x="863.87" y="76" width="2.74" height="12" fill="#563D7C"/><rect x="866.61" y="76" width="1.04" height="12" fill="#E34C26"/><rect x="867.65" y="76" width="1.05" height="12" fill="#64748B"/><rect x="868.7" y="76" width="0.87" height="12" fill="#64748B"/><rect x="869.57" y="76" width="0.79" height="12" fill="#64748B"/><rect x="870.36" y="76" width="0.45" height="12" fill="#64748B"/><rect x="870.81" y="76" width="0.42" height="12" fill="#64748B"/><rect x="871.23" y="76" width="0.28" height="12" fill="#384D54"/><rect x="871.51" y="76" width="0.24" height="12" fill="#427819"/><rect x="871.75" y="76" width="0.08" height="12" fill="#64748B"/><rect x="871.83" y="76" width="0.08" height="12" fill="#64748B"/><rect x="871.91" y="76" width="0.03" height="12" fill="#64748B"/><rect x="871.94" y="76" width="0.02" height="12" fill="#64748B"/><rect x="871.96" y="76" width="0.01" height="12" fill="#64748B"/><rect x="871.97" y="76" width="0.02" height="12" fill="#64748B"/><rect x="871.99" y="76" width="0.01" height="12" fill="#64748B"/><rect x="872" y="76" width="0" height="12" fill="#64748B"/></g>
 
-    <circle cx="34" cy="124" r="4" fill="#00ADD8"/>
-    <text class="ink" x="48" y="128">Go</text>
-    <text class="muted" x="872" y="128" text-anchor="end">58.8% · 44.28 MB</text>
+    <circle cx="34" cy="124" r="4" fill="#3178C6"/>
+    <text class="ink" x="48" y="128">TypeScript</text>
+    <text class="muted" x="872" y="128" text-anchor="end">52.7% · 74.57 MB</text>
     <line class="rule" x1="28" y1="145" x2="872" y2="145"/>
-    <circle cx="34" cy="158" r="4" fill="#3178C6"/>
-    <text class="ink" x="48" y="162">TypeScript</text>
-    <text class="muted" x="872" y="162" text-anchor="end">22.1% · 16.62 MB</text>
+    <circle cx="34" cy="158" r="4" fill="#00ADD8"/>
+    <text class="ink" x="48" y="162">Go</text>
+    <text class="muted" x="872" y="162" text-anchor="end">34.1% · 48.33 MB</text>
     <line class="rule" x1="28" y1="179" x2="872" y2="179"/>
     <circle cx="34" cy="192" r="4" fill="#64748B"/>
     <text class="ink" x="48" y="196">Vue</text>
-    <text class="muted" x="872" y="196" text-anchor="end">14.2% · 10.70 MB</text>
+    <text class="muted" x="872" y="196" text-anchor="end">8.5% · 12.00 MB</text>
     <line class="rule" x1="28" y1="213" x2="872" y2="213"/>
     <circle cx="34" cy="226" r="4" fill="#3572A5"/>
     <text class="ink" x="48" y="230">Python</text>
-    <text class="muted" x="872" y="230" text-anchor="end">1.8% · 1.36 MB</text>
+    <text class="muted" x="872" y="230" text-anchor="end">1.6% · 2.29 MB</text>
     <line class="rule" x1="28" y1="247" x2="872" y2="247"/>
     <circle cx="34" cy="260" r="4" fill="#F1E05A"/>
     <text class="ink" x="48" y="264">JavaScript</text>
-    <text class="muted" x="872" y="264" text-anchor="end">1.8% · 1.35 MB</text>
+    <text class="muted" x="872" y="264" text-anchor="end">1.6% · 2.28 MB</text>
     <line class="rule" x1="28" y1="281" x2="872" y2="281"/>
     <circle cx="34" cy="294" r="4" fill="#89E051"/>
     <text class="ink" x="48" y="298">Shell</text>
-    <text class="muted" x="872" y="298" text-anchor="end">0.6% · 459.7 KB</text>
+    <text class="muted" x="872" y="298" text-anchor="end">0.6% · 799.9 KB</text>
     <line class="rule" x1="28" y1="315" x2="872" y2="315"/>
     <circle cx="34" cy="328" r="4" fill="#563D7C"/>
     <text class="ink" x="48" y="332">CSS</text>
-    <text class="muted" x="872" y="332" text-anchor="end">0.3% · 265.1 KB</text>
+    <text class="muted" x="872" y="332" text-anchor="end">0.3% · 469.6 KB</text>
     <line class="rule" x1="28" y1="349" x2="872" y2="349"/>
     <circle cx="34" cy="362" r="4" fill="#E34C26"/>
     <text class="ink" x="48" y="366">HTML</text>
-    <text class="muted" x="872" y="366" text-anchor="end">0.1% · 111.0 KB</text>
+    <text class="muted" x="872" y="366" text-anchor="end">0.1% · 180.1 KB</text>
     <line class="rule" x1="28" y1="383" x2="872" y2="383"/>
     <circle cx="34" cy="396" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="400">PHP</text>
-    <text class="muted" x="872" y="400" text-anchor="end">0.1% · 73.2 KB</text>
+    <text class="ink" x="48" y="400">Swift</text>
+    <text class="muted" x="872" y="400" text-anchor="end">0.1% · 179.0 KB</text>
     <line class="rule" x1="28" y1="417" x2="872" y2="417"/>
-    <circle cx="34" cy="430" r="4" fill="#427819"/>
-    <text class="ink" x="48" y="434">Makefile</text>
-    <text class="muted" x="872" y="434" text-anchor="end">0.1% · 41.4 KB</text>
+    <circle cx="34" cy="430" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="434">PLpgSQL</text>
+    <text class="muted" x="872" y="434" text-anchor="end">0.1% · 151.0 KB</text>
     <line class="rule" x1="28" y1="451" x2="872" y2="451"/>
-    <circle cx="34" cy="464" r="4" fill="#384D54"/>
-    <text class="ink" x="48" y="468">Dockerfile</text>
-    <text class="muted" x="872" y="468" text-anchor="end">0.0% · 17.1 KB</text>
+    <circle cx="34" cy="464" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="468">Kotlin</text>
+    <text class="muted" x="872" y="468" text-anchor="end">0.1% · 135.8 KB</text>
     <line class="rule" x1="28" y1="485" x2="872" y2="485"/>
     <circle cx="34" cy="498" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="502">Solidity</text>
-    <text class="muted" x="872" y="502" text-anchor="end">0.0% · 13.4 KB</text>
+    <text class="ink" x="48" y="502">Astro</text>
+    <text class="muted" x="872" y="502" text-anchor="end">0.1% · 76.0 KB</text>
     <line class="rule" x1="28" y1="519" x2="872" y2="519"/>
     <circle cx="34" cy="532" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="536">SCSS</text>
-    <text class="muted" x="872" y="536" text-anchor="end">0.0% · 3.1 KB</text>
+    <text class="ink" x="48" y="536">PHP</text>
+    <text class="muted" x="872" y="536" text-anchor="end">0.1% · 73.2 KB</text>
     <line class="rule" x1="28" y1="553" x2="872" y2="553"/>
-    <circle cx="34" cy="566" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="570">Handlebars</text>
-    <text class="muted" x="872" y="570" text-anchor="end">0.0% · 2.7 KB</text>
+    <circle cx="34" cy="566" r="4" fill="#384D54"/>
+    <text class="ink" x="48" y="570">Dockerfile</text>
+    <text class="muted" x="872" y="570" text-anchor="end">0.0% · 47.2 KB</text>
     <line class="rule" x1="28" y1="587" x2="872" y2="587"/>
-    <circle cx="34" cy="600" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="604">HCL</text>
-    <text class="muted" x="872" y="604" text-anchor="end">0.0% · 2.4 KB</text>
+    <circle cx="34" cy="600" r="4" fill="#427819"/>
+    <text class="ink" x="48" y="604">Makefile</text>
+    <text class="muted" x="872" y="604" text-anchor="end">0.0% · 41.7 KB</text>
     <line class="rule" x1="28" y1="621" x2="872" y2="621"/>
     <circle cx="34" cy="634" r="4" fill="#64748B"/>
-    <text class="ink" x="48" y="638">PowerShell</text>
-    <text class="muted" x="872" y="638" text-anchor="end">0.0% · 2.1 KB</text>
+    <text class="ink" x="48" y="638">C</text>
+    <text class="muted" x="872" y="638" text-anchor="end">0.0% · 13.7 KB</text>
+    <line class="rule" x1="28" y1="655" x2="872" y2="655"/>
+    <circle cx="34" cy="668" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="672">Solidity</text>
+    <text class="muted" x="872" y="672" text-anchor="end">0.0% · 13.4 KB</text>
+    <line class="rule" x1="28" y1="689" x2="872" y2="689"/>
+    <circle cx="34" cy="702" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="706">Ruby</text>
+    <text class="muted" x="872" y="706" text-anchor="end">0.0% · 5.0 KB</text>
+    <line class="rule" x1="28" y1="723" x2="872" y2="723"/>
+    <circle cx="34" cy="736" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="740">SCSS</text>
+    <text class="muted" x="872" y="740" text-anchor="end">0.0% · 3.1 KB</text>
+    <line class="rule" x1="28" y1="757" x2="872" y2="757"/>
+    <circle cx="34" cy="770" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="774">Handlebars</text>
+    <text class="muted" x="872" y="774" text-anchor="end">0.0% · 2.7 KB</text>
+    <line class="rule" x1="28" y1="791" x2="872" y2="791"/>
+    <circle cx="34" cy="804" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="808">HCL</text>
+    <text class="muted" x="872" y="808" text-anchor="end">0.0% · 2.4 KB</text>
+    <line class="rule" x1="28" y1="825" x2="872" y2="825"/>
+    <circle cx="34" cy="838" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="842">PowerShell</text>
+    <text class="muted" x="872" y="842" text-anchor="end">0.0% · 2.1 KB</text>
+    <line class="rule" x1="28" y1="859" x2="872" y2="859"/>
+    <circle cx="34" cy="872" r="4" fill="#64748B"/>
+    <text class="ink" x="48" y="876">NSIS</text>
+    <text class="muted" x="872" y="876" text-anchor="end">0.0% · 414 B</text>
 </svg>
