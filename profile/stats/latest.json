@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30 05:58 CST",
+  "generatedAt": "2026-12-31 05:45 CST",
   "org": "ternsms",
   "repos": [
     "ternsms/sms-origin-ci-pilot",
@@ -14,11 +14,11 @@
     "ternsms/webclone",
     "ternsms/legacy-smpp-proxy"
   ],
-  "totalCommits": 4960,
+  "totalCommits": 4969,
   "contributors": [
     {
       "login": "backspace135",
-      "commits": 1690,
+      "commits": 1691,
       "repos": [
         ".github",
         "baoliao",
@@ -33,14 +33,14 @@
     },
     {
       "login": "Night-stars-1",
-      "commits": 1076,
+      "commits": 1077,
       "repos": [
         "baoliao",
         "legacy-smpp-proxy",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-12-29"
+      "lastDate": "2026-12-30"
     },
     {
       "login": "xiaoxiongxiong",
@@ -62,26 +62,26 @@
     },
     {
       "login": "fobole-openthedoor",
-      "commits": 296,
+      "commits": 297,
       "repos": [
         "sms",
         "sms-monitor",
         "sms-origin-ci-pilot"
       ],
-      "lastDate": "2026-12-29"
+      "lastDate": "2026-12-30"
     },
     {
       "login": "Birditch",
-      "commits": 269,
+      "commits": 271,
       "repos": [
         "baoliao",
         "sms"
       ],
-      "lastDate": "2026-12-28"
+      "lastDate": "2026-12-30"
     },
     {
       "login": "yuda-bai",
-      "commits": 248,
+      "commits": 252,
       "repos": [
         "baoliao",
         "bot-room",
@@ -134,9 +134,9 @@
   ],
   "languages": {
     "Python": 2944229,
-    "Shell": 1246791,
-    "TypeScript": 86739538,
-    "Go": 81066509,
+    "Shell": 1246879,
+    "TypeScript": 86748141,
+    "Go": 81224793,
     "JavaScript": 3336442,
     "CSS": 599835,
     "HTML": 204188,
@@ -150,7 +150,7 @@
     "NSIS": 414,
     "PowerShell": 2127,
     "Makefile": 46562,
-    "Vue": 16813570,
+    "Vue": 16815402,
     "SMT": 78170,
     "Lua": 24528,
     "Lean": 22287,
