@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31 05:45 CST",
+  "generatedAt": "2027-01-01 05:40 CST",
   "org": "ternsms",
   "repos": [
     "ternsms/sms-origin-ci-pilot",
@@ -14,11 +14,11 @@
     "ternsms/webclone",
     "ternsms/legacy-smpp-proxy"
   ],
-  "totalCommits": 4969,
+  "totalCommits": 4994,
   "contributors": [
     {
       "login": "backspace135",
-      "commits": 1691,
+      "commits": 1698,
       "repos": [
         ".github",
         "baoliao",
@@ -29,18 +29,18 @@
         "sms-monitor",
         "webclone"
       ],
-      "lastDate": "2026-12-30"
+      "lastDate": "2027-01-01"
     },
     {
       "login": "Night-stars-1",
-      "commits": 1077,
+      "commits": 1080,
       "repos": [
         "baoliao",
         "legacy-smpp-proxy",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-12-30"
+      "lastDate": "2027-01-01"
     },
     {
       "login": "xiaoxiongxiong",
@@ -62,33 +62,33 @@
     },
     {
       "login": "fobole-openthedoor",
-      "commits": 297,
+      "commits": 302,
       "repos": [
         "sms",
         "sms-monitor",
         "sms-origin-ci-pilot"
       ],
-      "lastDate": "2026-12-30"
+      "lastDate": "2026-12-31"
     },
     {
       "login": "Birditch",
-      "commits": 271,
+      "commits": 272,
       "repos": [
         "baoliao",
         "sms"
       ],
-      "lastDate": "2026-12-30"
+      "lastDate": "2027-01-01"
     },
     {
       "login": "yuda-bai",
-      "commits": 252,
+      "commits": 261,
       "repos": [
         "baoliao",
         "bot-room",
         "sms",
         "sms-monitor"
       ],
-      "lastDate": "2026-12-30"
+      "lastDate": "2027-01-01"
     },
     {
       "login": "yun12370",
@@ -133,12 +133,12 @@
     }
   ],
   "languages": {
-    "Python": 2944229,
-    "Shell": 1246879,
-    "TypeScript": 86748141,
-    "Go": 81224793,
+    "Python": 2965077,
+    "Shell": 1253423,
+    "TypeScript": 86800261,
+    "Go": 81415646,
     "JavaScript": 3336442,
-    "CSS": 599835,
+    "CSS": 599957,
     "HTML": 204188,
     "Swift": 183254,
     "PLpgSQL": 175339,
@@ -150,8 +150,8 @@
     "NSIS": 414,
     "PowerShell": 2127,
     "Makefile": 46562,
-    "Vue": 16815402,
-    "SMT": 78170,
+    "Vue": 16820939,
+    "SMT": 80474,
     "Lua": 24528,
     "Lean": 22287,
     "Solidity": 13685,
